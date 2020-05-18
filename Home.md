@@ -1,5 +1,7 @@
 Welcome to the FIBlock wiki!
 
+FIBlock (Fault Injection Block) for MATLAB Simulink models.
+
 Fault Injection Block enable conduction of the fault injection experiments in MATLAB Simulink models for the model-based safety assessment.
 [Detailed article](https://flatag.tech/fiblock.html)
 
