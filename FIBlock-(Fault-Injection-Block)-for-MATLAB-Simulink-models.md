@@ -3,6 +3,9 @@ Welcome to the FIBlock wiki!
 Fault Injection Block enable conduction of the fault injection experiments in MATLAB Simulink models for the model-based safety assessment.
 [Detailed article](https://flatag.tech/fiblock.html)
 
+Failure rate distribution is not supported yet! Bit flips, Time delay, and Noise faults may have some bugs :D
+In different FIBlock instances, the 'name' of the block in GUI must be different (must be an integer number).
+
 In FIBlock GUI you can specify:
 
 **1. Types of fault.**
