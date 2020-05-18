@@ -27,7 +27,9 @@ In FIBlock GUI you can specify:
 * _Infinite time:_ the block produces erroneous output until the end of the simulation;
 * _Mean Time to Repair:_ normally distributed MTTR regulates the time of the error effect.
 
-FIBlock also supports, what I call, a chained fault injection. Second output of the main MATLAB Function block emits a trigger flag. This output signal could be connected to the second input of the FIBlock. In case of the fault injection, emitted trigger flag connected to the different FIBlock, will force trigger the fault injection in the last one.
+FIBlock also supports, what I call, a chained fault injection. Second output of a FIBlock emits a trigger flag.
+This output signal could be connected to the second input of other FIBlock.
+In case of the fault injection, emitted trigger flag connected to the different FIBlock, will force trigger the fault injection in the last one.
 
 
 Made By Tagir Fabarisov, TU Dresden 2020, GNU General Public License v3.0
