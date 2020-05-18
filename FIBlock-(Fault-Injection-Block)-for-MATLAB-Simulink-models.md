@@ -26,3 +26,5 @@ In FIBlock GUI you can specify:
 * _Constant time:_ the block produces erroneous output during the specified time period;
 * _Infinite time:_ the block produces erroneous output until the end of the simulation;
 * _Mean Time to Repair:_ normally distributed MTTR regulates the time of the error effect.
+
+Made By Tagir Fabarisov, TU Dresden 2020, GNU General Public License v3.0
