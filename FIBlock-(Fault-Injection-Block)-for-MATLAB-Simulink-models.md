@@ -4,6 +4,7 @@ Fault Injection Block enable conduction of the fault injection experiments in MA
 [Detailed article](https://flatag.tech/fiblock.html)
 
 Failure rate distribution is not supported yet! Bit flips, Time delay, and Noise faults may have some bugs :D
+
 In different FIBlock instances, the 'name' of the block in GUI must be different (must be an integer number).
 
 In FIBlock GUI you can specify:
